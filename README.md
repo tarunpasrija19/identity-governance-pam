@@ -46,3 +46,7 @@ The 60-minute maximum and the two approvers are exercise assumptions. Before a r
 ### Design references
 
 [Microsoft lifecycle workflows](https://learn.microsoft.com/en-us/entra/id-governance/what-are-lifecycle-workflows) · [SailPoint separation of duties](https://documentation.sailpoint.com/saas/help/sod/index.html) · [Microsoft Conditional Access](https://learn.microsoft.com/en-us/entra/identity/conditional-access/overview)
+
+## Reviewer exercise
+
+[When should a payment approver be activated?](REVIEW.md) Follow the evidence, challenge one assumption and document your decision.
