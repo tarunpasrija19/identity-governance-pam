@@ -1,0 +1,10 @@
+[
+  {"id":"J01","event":"join","role":"maker","current":[]},
+  {"id":"M02","event":"move","role":"checker","current":["staff","payment.create"]},
+  {"id":"L03","event":"leave","current":["staff","vault.use","admin.eligible"]},
+  {"id":"R04","event":"review","role":"maker","current":["staff","payment.create","payment.approve"]},
+  {"id":"P05","event":"review","role":"operator","current":["staff","admin.eligible","vault.use"],"approval":{"by":"owner-2","from":100,"until":160},"mfa":true,"managed":true},
+  {"id":"P06","event":"review","role":"operator","current":["staff","admin.eligible"],"approval":{"by":"owner-2","from":120,"until":180},"mfa":true,"managed":true},
+  {"id":"P07","event":"review","role":"operator","current":["staff","admin.eligible","vault.use"],"approval":{"by":"owner-2","from":120,"until":180},"mfa":false,"managed":true},
+  {"id":"R08","event":"review","role":"maker","current":["staff","payment.create","legacy.export"]}
+]

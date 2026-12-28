@@ -1,0 +1,119 @@
+[
+  {
+    "id": "J01",
+    "event": "join",
+    "decision": "standard",
+    "disable": false,
+    "conflict_now": false,
+    "conflict_if_added_first": false,
+    "review_unknown": [],
+    "revoke": [],
+    "deferred": [],
+    "propose": [
+      "payment.create",
+      "staff"
+    ]
+  },
+  {
+    "id": "M02",
+    "event": "move",
+    "decision": "standard",
+    "disable": false,
+    "conflict_now": false,
+    "conflict_if_added_first": true,
+    "review_unknown": [],
+    "revoke": [
+      "payment.create"
+    ],
+    "deferred": [
+      "payment.approve"
+    ],
+    "propose": []
+  },
+  {
+    "id": "L03",
+    "event": "leave",
+    "decision": "disable",
+    "disable": true,
+    "conflict_now": false,
+    "conflict_if_added_first": false,
+    "review_unknown": [],
+    "revoke": [
+      "admin.eligible",
+      "staff",
+      "vault.use"
+    ],
+    "deferred": [],
+    "propose": []
+  },
+  {
+    "id": "R04",
+    "event": "review",
+    "decision": "standard",
+    "disable": false,
+    "conflict_now": true,
+    "conflict_if_added_first": true,
+    "review_unknown": [],
+    "revoke": [
+      "payment.approve"
+    ],
+    "deferred": [],
+    "propose": []
+  },
+  {
+    "id": "P05",
+    "event": "review",
+    "decision": "outside_window",
+    "disable": false,
+    "conflict_now": false,
+    "conflict_if_added_first": false,
+    "review_unknown": [],
+    "revoke": [
+      "vault.use"
+    ],
+    "deferred": [],
+    "propose": []
+  },
+  {
+    "id": "P06",
+    "event": "review",
+    "decision": "time_limited",
+    "disable": false,
+    "conflict_now": false,
+    "conflict_if_added_first": false,
+    "review_unknown": [],
+    "revoke": [],
+    "deferred": [],
+    "propose": [
+      "vault.use"
+    ]
+  },
+  {
+    "id": "P07",
+    "event": "review",
+    "decision": "conditions_failed",
+    "disable": false,
+    "conflict_now": false,
+    "conflict_if_added_first": false,
+    "review_unknown": [],
+    "revoke": [
+      "vault.use"
+    ],
+    "deferred": [],
+    "propose": []
+  },
+  {
+    "id": "R08",
+    "event": "review",
+    "decision": "standard",
+    "disable": false,
+    "conflict_now": false,
+    "conflict_if_added_first": false,
+    "review_unknown": [
+      "legacy.export"
+    ],
+    "revoke": [],
+    "deferred": [],
+    "propose": []
+  }
+]
